@@ -35,7 +35,7 @@ def vorschau_behalten(fn, html):
         return html
     return re.sub(r'(<meta property="og:url"[^>]*>\n)', lambda x: x.group(1) + m.group(0), html, count=1)
 
-def page(fn, title, desc, eyebrow, h1, body, current, scripts=""):
+def page(fn, title, desc, eyebrow, h1, body, current, scripts="", kopf=""):
     nav = "\n".join(
         f'      <a href="{h}"{" aria-current=\"page\"" if h == current else (" aria-current=\"true\"" if current == "quellen" and False else "")}>{t}</a>'
         for h, t in NAV)
@@ -76,7 +76,7 @@ def page(fn, title, desc, eyebrow, h1, body, current, scripts=""):
 </div></div>
 <main class="wrap" id="inhalt">
   <header>
-    <div class="brand"><div class="brand-text">
+{kopf}    <div class="brand"><div class="brand-text">
       <div class="eyebrow">{eyebrow}</div>
       <h1>{h1}</h1>
     </div></div>
@@ -465,8 +465,12 @@ karte = f"""  <details class="intro" id="intro" open>
 }})();
 </script>
 """
+# Kopfbild der Startseite: KI-generiertes Symbolbild (von Jan geliefert, 30.11.2026), Muster der Luchmann-Seite.
+KOPFBILD = """    <figure class="kopfbild"><div class="kopfbild-rahmen"><img src="bilder/titelbild.jpg" alt="KI-generierte Illustration: verschlammter britischer Panzer mit seitlichem Geschütz in einem zerschossenen Gelände mit kahlen Baumstümpfen" width="1400" height="788" style="object-position:50% 45%"><span class="ki">KI-Bild</span></div>
+      <figcaption>KI-generierte Illustration, kein historisches Foto. Sie soll einen Eindruck vom Gelände und von den Panzern des Jahres 1917 geben; Einzelheiten des Fahrzeugs sind nicht genau. Ein zeitgenössisches Foto eines Panzers von Bullecourt steht auf der Seite <a href="panzer.html">Panzer</a>.</figcaption></figure>
+"""
 page("index.html", "Bullecourt 1917", "Die Schlachten bei Bullecourt im April und Mai 1917, Schwerpunkt Panzer: interaktive Karte des Gefechtsfelds, Ablauf, Zahlen, Deutungen, mit Belegstatus je Aussage.",
-     "Westfront · April und Mai 1917", "Die Schlachten bei Bullecourt", karte + STATUS, "index.html")
+     "Westfront · April und Mai 1917", "Die Schlachten bei Bullecourt", karte + STATUS, "index.html", kopf=KOPFBILD)
 
 # Alte Adresse karte.html leitet auf die Startseite um.
 (ROOT / "karte.html").write_text("""<!doctype html>

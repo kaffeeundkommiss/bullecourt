@@ -24,6 +24,13 @@ body { margin: 0; background: var(--paper); color: var(--ink); font: 400 16px/1.
   display: grid; grid-template-columns: minmax(0, 1fr); gap: 26px }
 .wrap > * { min-width: 0 }
 header { display: grid; gap: 10px }
+/* Kopfbild der Startseite (KI-Symbolbild mit Schild) */
+.kopfbild { margin: 0 0 6px }
+.kopfbild-rahmen { position: relative; height: clamp(190px, 28vw, 340px); overflow: hidden; background: #24221D; border-bottom: 4px solid var(--red) }
+.kopfbild img { display: block; width: 100%; height: 100%; object-fit: cover }
+.kopfbild .ki { position: absolute; top: 10px; right: 10px; padding: 3px 6px 2px; background: rgba(20,18,15,.82); color: #fff; font: 600 11px/1 var(--f-display); letter-spacing: .12em; text-transform: uppercase; border-radius: 3px }
+.kopfbild figcaption { margin-top: 6px; font-size: 12.5px; line-height: 1.4; color: var(--muted) }
+.kopfbild figcaption a { color: inherit }
 .brand { display: flex; align-items: center; gap: 16px }
 .brand-text { display: grid; gap: 6px; min-width: 0 }
 .logo { width: 76px; height: 76px; flex: none }
