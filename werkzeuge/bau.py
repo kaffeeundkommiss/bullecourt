@@ -90,7 +90,8 @@ def page(fn, title, desc, eyebrow, h1, body, current, scripts=""):
 <footer class="kk-fuss"><div class="kk-in">
   <p><a href="https://kaffeeundkommiss.github.io/">Kaffee und Kommiss</a>: Geschichte, Sicherheitspolitik und Politik mit Quellen. Private, nichtkommerzielle Zusammenstellung. Fehler gefunden? <a href="https://kaffeeundkommiss.github.io/kontakt/">Bitte mit Quelle melden</a>. <a href="https://kaffeeundkommiss.github.io/kontakt/#impressum">Impressum</a> · <a href="https://kaffeeundkommiss.github.io/kontakt/#datenschutz">Datenschutz</a></p>
 </div></footer>
-{scripts}</body>
+{scripts}<script src="link-teilen.js?v=1" defer></script>
+</body>
 </html>
 """
     html = vorschau_behalten(fn, html)
