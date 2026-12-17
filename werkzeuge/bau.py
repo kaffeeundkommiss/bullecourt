@@ -65,7 +65,7 @@ def page(fn, title, desc, eyebrow, h1, body, current, scripts="", kopf=""):
 <link rel="stylesheet" href="basis.css">
 <link rel="stylesheet" href="seite.css">
 <link rel="stylesheet" href="bereich.css">
-</head>
+{UEBERGANG_CSS if fn == "index.html" else ""}</head>
 <body>
 <div class="kk-leiste"><div class="kk-in">
   <a class="kk-haus" href="https://kaffeeundkommiss.github.io/"><img src="kk-tasse.svg" alt="" width="22" height="22"><span>Kaffee und Kommiss</span></a>
@@ -466,7 +466,16 @@ karte = f"""  <details class="intro" id="intro" open>
 </script>
 """
 # Kopfbild der Startseite: KI-generiertes Symbolbild (von Jan geliefert, 30.11.2026), Muster der Luchmann-Seite.
-KOPFBILD = """    <figure class="kopfbild"><div class="kopfbild-rahmen"><img src="bilder/titelbild.jpg" alt="KI-generierte Illustration: verschlammter britischer Panzer mit seitlichem Geschütz in einem zerschossenen Gelände mit kahlen Baumstümpfen" width="1400" height="788" style="object-position:50% 45%"><span class="ki">KI-Bild</span></div>
+# Überblendung von der Kachel auf geschichte/erster-weltkrieg/landkrieg/ (17.12.2026, View Transitions API):
+# gleicher view-transition-name wie dort (gliederung.py, BULLECOURT video). Inline im <head>, weil die Regel
+# beim ersten Zeichnen der Seite feststehen muss (eine externe Datei griff im Test nicht zuverlässig).
+# Startwerte zum Anpassen: .6 s Morphing, .35 s Überblendung des Rests.
+UEBERGANG_CSS = ("<style>@view-transition{navigation:auto}"
+                 "::view-transition-group(kachel-bullecourt){animation-duration:.6s;animation-timing-function:cubic-bezier(.2,.8,.2,1)}"
+                 "::view-transition-old(kachel-bullecourt),::view-transition-new(kachel-bullecourt){height:100%;object-fit:cover;overflow:clip}"
+                 "::view-transition-old(root),::view-transition-new(root){animation-duration:.35s}"
+                 "@media (prefers-reduced-motion: reduce){@view-transition{navigation:none}}</style>\n")
+KOPFBILD = """    <figure class="kopfbild"><div class="kopfbild-rahmen" style="view-transition-name:kachel-bullecourt"><img src="bilder/titelbild.jpg" alt="KI-generierte Illustration: verschlammter britischer Panzer mit seitlichem Geschütz in einem zerschossenen Gelände mit kahlen Baumstümpfen" width="1400" height="788" style="object-position:50% 45%"><span class="ki">KI-Bild</span></div>
       <figcaption>KI-generierte Illustration, kein historisches Foto. Sie soll einen Eindruck vom Gelände und von den Panzern des Jahres 1917 geben; Einzelheiten des Fahrzeugs sind nicht genau. Ein zeitgenössisches Foto eines Panzers von Bullecourt steht auf der Seite <a href="panzer.html">Panzer</a>.</figcaption></figure>
 """
 page("index.html", "Bullecourt 1917", "Die Schlachten bei Bullecourt im April und Mai 1917, Schwerpunkt Panzer: interaktive Karte des Gefechtsfelds, Ablauf, Zahlen, Deutungen, mit Belegstatus je Aussage.",
