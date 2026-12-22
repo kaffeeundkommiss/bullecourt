@@ -43,6 +43,7 @@ def page(fn, title, desc, eyebrow, h1, body, current, scripts="", kopf=""):
 <html lang="de" class="kk-b-gesch">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' https://kaffeeundkommiss.github.io; script-src 'self' https://kaffeeundkommiss.github.io 'unsafe-inline'; style-src 'self' https://kaffeeundkommiss.github.io 'unsafe-inline'; img-src 'self' https://kaffeeundkommiss.github.io data: blob:; font-src 'self' https://kaffeeundkommiss.github.io data:; connect-src 'self' https://kaffeeundkommiss.github.io https://api.dawum.de; media-src 'self' https://kaffeeundkommiss.github.io blob:; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{title}</title>
 <meta name="description" content="{desc}">
@@ -88,7 +89,7 @@ def page(fn, title, desc, eyebrow, h1, body, current, scripts="", kopf=""):
   <p class="qnav"><a class="qbtn" href="quellen.html">Quellen</a></p>
 </main>
 <footer class="kk-fuss"><div class="kk-in">
-  <p><a href="https://kaffeeundkommiss.github.io/">Kaffee und Kommiss</a>: Geschichte, Sicherheitspolitik und Politik mit Quellen. Private, nichtkommerzielle Zusammenstellung. Fehler gefunden? <a href="https://kaffeeundkommiss.github.io/kontakt/">Bitte mit Quelle melden</a>. <a href="https://kaffeeundkommiss.github.io/kontakt/#impressum">Impressum</a> · <a href="https://kaffeeundkommiss.github.io/kontakt/#datenschutz">Datenschutz</a></p>
+  <p><a href="https://kaffeeundkommiss.github.io/">Kaffee und Kommiss</a>: Geschichte, Sicherheitspolitik und Politik mit Quellen. Private, nichtkommerzielle Zusammenstellung, mit KI erstellt (<a href="https://kaffeeundkommiss.github.io/ueber/">Über diese Seite</a>). Fehler gefunden? <a href="https://kaffeeundkommiss.github.io/kontakt/">Bitte mit Quelle melden</a>. <a href="https://kaffeeundkommiss.github.io/kontakt/#impressum">Impressum</a> · <a href="https://kaffeeundkommiss.github.io/kontakt/#datenschutz">Datenschutz</a></p>
 </div></footer>
 {scripts}<script src="link-teilen.js?v=1" defer></script>
 <script src="https://kaffeeundkommiss.github.io/suche.js" defer></script>
@@ -487,6 +488,7 @@ page("index.html", "Bullecourt 1917", "Die Schlachten bei Bullecourt im April un
 <html lang="de">
 <head>
 <meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' https://kaffeeundkommiss.github.io; script-src 'self' https://kaffeeundkommiss.github.io 'unsafe-inline'; style-src 'self' https://kaffeeundkommiss.github.io 'unsafe-inline'; img-src 'self' https://kaffeeundkommiss.github.io data: blob:; font-src 'self' https://kaffeeundkommiss.github.io data:; connect-src 'self' https://kaffeeundkommiss.github.io https://api.dawum.de; media-src 'self' https://kaffeeundkommiss.github.io blob:; object-src 'none'; base-uri 'self'; form-action 'self'">
 <title>Bullecourt 1917</title>
 <meta name="robots" content="noindex">
 <link rel="canonical" href="https://kaffeeundkommiss.github.io/bullecourt/">
