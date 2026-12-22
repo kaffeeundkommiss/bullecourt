@@ -70,7 +70,7 @@ def page(fn, title, desc, eyebrow, h1, body, current, scripts="", kopf=""):
 <body>
 <div class="kk-leiste"><div class="kk-in">
   <a class="kk-haus" href="https://kaffeeundkommiss.github.io/"><img src="kk-tasse.svg" alt="" width="22" height="22"><span>Kaffee und Kommiss</span></a>
-  <nav class="kk-bereiche" aria-label="Bereiche"><a href="https://kaffeeundkommiss.github.io/geschichte/" aria-current="true">Geschichte</a><a href="https://kaffeeundkommiss.github.io/sicherheitspolitik/"><span class="kk-lang">Sicherheitspolitik</span><span class="kk-kurz">Sicherheit</span></a><a href="https://kaffeeundkommiss.github.io/politik/">Politik</a></nav>
+  <nav class="kk-bereiche" aria-label="Bereiche"><a href="https://kaffeeundkommiss.github.io/politik/">Politik</a><a href="https://kaffeeundkommiss.github.io/sicherheitspolitik/"><span class="kk-lang">Sicherheitspolitik</span><span class="kk-kurz">Sicherheit</span></a><a href="https://kaffeeundkommiss.github.io/geschichte/" aria-current="true">Geschichte</a></nav>
 </div></div>
 {pfad(fn)}<div class="kk-kopf"><div class="kk-in">
   <a class="kk-schild" href="https://kaffeeundkommiss.github.io/geschichte/erster-weltkrieg/landkrieg/"><img src="icons/favicon.svg" alt="" width="44" height="44"><span><span class="kk-name" style="display:block">Landkrieg 1914–1918</span><span class="kk-unter" style="display:block">Panzer und Infanterie bei Bullecourt 1917</span></span></a>
@@ -89,7 +89,7 @@ def page(fn, title, desc, eyebrow, h1, body, current, scripts="", kopf=""):
   <p class="qnav"><a class="qbtn" href="quellen.html">Quellen</a></p>
 </main>
 <footer class="kk-fuss"><div class="kk-in">
-  <p><a href="https://kaffeeundkommiss.github.io/">Kaffee und Kommiss</a>: Geschichte, Sicherheitspolitik und Politik mit Quellen. Private, nichtkommerzielle Zusammenstellung, mit KI erstellt (<a href="https://kaffeeundkommiss.github.io/ueber/">Über diese Seite</a>). Fehler gefunden? <a href="https://kaffeeundkommiss.github.io/kontakt/">Bitte mit Quelle melden</a>. <a href="https://kaffeeundkommiss.github.io/kontakt/#impressum">Impressum</a> · <a href="https://kaffeeundkommiss.github.io/kontakt/#datenschutz">Datenschutz</a></p>
+  <p><a href="https://kaffeeundkommiss.github.io/">Kaffee und Kommiss</a>: Politik, Sicherheitspolitik und Geschichte mit Quellen. Private, nichtkommerzielle Zusammenstellung, mit KI erstellt (<a href="https://kaffeeundkommiss.github.io/ueber/">Über diese Seite</a>). Fehler gefunden? <a href="https://kaffeeundkommiss.github.io/kontakt/">Bitte mit Quelle melden</a>. <a href="https://kaffeeundkommiss.github.io/kontakt/#impressum">Impressum</a> · <a href="https://kaffeeundkommiss.github.io/kontakt/#datenschutz">Datenschutz</a></p>
 </div></footer>
 {scripts}<script src="link-teilen.js?v=1" defer></script>
 <script src="https://kaffeeundkommiss.github.io/suche.js" defer></script>
