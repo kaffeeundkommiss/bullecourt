@@ -149,7 +149,7 @@ ol.srcs li:target { background: var(--red-soft); outline: 6px solid var(--red-so
 .ksteps button .t { font-weight: 600 }
 .kwrap { display: grid; grid-template-columns: minmax(0, 1fr) 320px; gap: 14px 22px; align-items: start; margin-top: 12px }
 .kfig { margin: 0; display: grid; gap: 8px; min-width: 0 }
-.kpanel { display: grid; gap: 10px; position: sticky; top: 12px }
+.kpanel { display: grid; gap: 10px; position: sticky; top: calc(var(--kk-leiste-h, 0px) + 12px) }
 .ktext { display: grid; gap: 8px; background: var(--panel); border: 1px solid var(--rule); border-left: 4px solid var(--ally); border-radius: 3px; padding: 12px 14px }
 .ktext[hidden] { display: none }
 .ktext h3 { margin: 0; font: 600 20px/1.15 var(--f-display); display: grid; gap: 3px }
