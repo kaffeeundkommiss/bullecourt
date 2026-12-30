@@ -1,4 +1,4 @@
-{ "basis": "https://kaffeeundkommiss.github.io/bullecourt/", "ordner": "vorschau", "site_name": "Erster Weltkrieg",
+{ "basis": "https://kaffeeundkommiss.github.io/bullecourt/", "ordner": "vorschau", "site_name": "Kaffee und Kommiss",
   "seiten": [
     { "datei": "index.html", "bild": "karte", "kicker": "Westfront · April und Mai 1917", "titel": "Bullecourt 1917",
       "vorlage": "werkzeuge/vorschau-start.html",

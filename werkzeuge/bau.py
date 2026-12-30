@@ -50,7 +50,7 @@ def page(fn, title, desc, eyebrow, h1, body, current, scripts="", kopf=""):
 <link rel="canonical" href="{BASE}{'' if fn == 'index.html' else fn}">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="de_DE">
-<meta property="og:site_name" content="Erster Weltkrieg">
+<meta property="og:site_name" content="Kaffee und Kommiss">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
 <meta property="og:url" content="{BASE}{'' if fn == 'index.html' else fn}">
@@ -221,7 +221,7 @@ body = f"""  <section class="sect">
 {tl2}    </ol>
   </section>
 """ + deut + STATUS
-page("schlachten.html", "Bullecourt 1917: Schlachten", "Die beiden Angriffe auf Bullecourt im April und Mai 1917: Zahlen, Ablauf, Deutungen, mit Belegstatus je Aussage.",
+page("schlachten.html", "Bullecourt 1917: Zwei Angriffe an der Westfront", "Die beiden Angriffe auf Bullecourt im April und Mai 1917: Zahlen, Ablauf, Deutungen, mit Belegstatus je Aussage.",
      "Bullecourt · April und Mai 1917", "Zwei Angriffe", body, "schlachten.html")
 
 # ---------- panzer.html ----------
@@ -300,7 +300,7 @@ blame = f"""  <section class="sect" aria-labelledby="sH">
   </section>
 """
 
-page("panzer.html", "Bullecourt 1917: Panzer", "Die zwölf britischen Panzer am 11. April 1917 bei Bullecourt: Fahrzeuge, Einzelschicksale, deutsche Abwehr und der Vorwurf der Feigheit.",
+page("panzer.html", "Bullecourt 1917: Panzer im Ersten Weltkrieg", "Die zwölf britischen Panzer am 11. April 1917 bei Bullecourt: Fahrzeuge, Einzelschicksale, deutsche Abwehr und der Vorwurf der Feigheit.",
      "Bullecourt · 11. April 1917", "Die Panzer", tech + table + ger + blame + STATUS, "panzer.html")
 
 # ---------- grabungen.html ----------
@@ -338,7 +338,7 @@ gr = f"""  <section class="sect">
     </ul>
   </section>
 """
-page("grabungen.html", "Bullecourt 1917: Grabungen", "Breaking Ground Heritage und Operation Nightingale: Veteranen graben 2017 bis 2019 bei Bullecourt nach Panzer 796.",
+page("grabungen.html", "Bullecourt 1917: Grabungen nach Panzer 796", "Breaking Ground Heritage und Operation Nightingale: Veteranen graben 2017 bis 2019 bei Bullecourt nach Panzer 796.",
      "Bullecourt · 2017 – 2019", "Grabungen nach Panzer 796", gr + STATUS, "grabungen.html")
 
 # ---------- index.html: Karte (Startseite) ----------
@@ -480,7 +480,7 @@ UEBERGANG_CSS = ("<style>@view-transition{navigation:auto}"
 KOPFBILD = """    <figure class="kopfbild"><div class="kopfbild-rahmen" style="view-transition-name:kachel-bullecourt"><img src="bilder/titelbild.jpg" alt="KI-generierte Illustration: verschlammter britischer Panzer mit seitlichem Geschütz in einem zerschossenen Gelände mit kahlen Baumstümpfen" width="1400" height="788" style="object-position:50% 45%"><span class="ki">KI-Bild</span></div>
       <figcaption>KI-generierte Illustration, kein historisches Foto. Sie soll einen Eindruck vom Gelände und von den Panzern des Jahres 1917 geben; Einzelheiten des Fahrzeugs sind nicht genau. Ein zeitgenössisches Foto eines Panzers von Bullecourt steht auf der Seite <a href="panzer.html">Panzer</a>.</figcaption></figure>
 """
-page("index.html", "Bullecourt 1917", "Die Schlachten bei Bullecourt im April und Mai 1917, Schwerpunkt Panzer: interaktive Karte des Gefechtsfelds, Ablauf, Zahlen, Deutungen, mit Belegstatus je Aussage.",
+page("index.html", "Bullecourt 1917: Schlachten an der Westfront", "Die Schlachten bei Bullecourt im April und Mai 1917, Schwerpunkt Panzer: interaktive Karte des Gefechtsfelds, Ablauf, Zahlen, Deutungen, mit Belegstatus je Aussage.",
      "Westfront · April und Mai 1917", "Die Schlachten bei Bullecourt", karte + STATUS, "index.html", kopf=KOPFBILD)
 
 # Alte Adresse karte.html leitet auf die Startseite um.
