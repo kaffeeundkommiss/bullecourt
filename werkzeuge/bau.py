@@ -70,7 +70,7 @@ def page(fn, title, desc, eyebrow, h1, body, current, scripts="", kopf=""):
 <body>
 <div class="kk-leiste"><div class="kk-in">
   <a class="kk-haus" href="https://kaffeeundkommiss.github.io/"><img src="kk-tasse.svg" alt="" width="22" height="22"><span>Kaffee und Kommiss</span></a>
-  <nav class="kk-bereiche" aria-label="Bereiche"><a href="https://kaffeeundkommiss.github.io/politik/">Politik</a><a href="https://kaffeeundkommiss.github.io/sicherheitspolitik/"><span class="kk-lang">Sicherheitspolitik</span><span class="kk-kurz">Sicherheit</span></a><a href="https://kaffeeundkommiss.github.io/geschichte/" aria-current="true">Geschichte</a></nav>
+  <nav class="kk-bereiche" aria-label="Bereiche"><a href="https://kaffeeundkommiss.github.io/politik/">Politik</a><a href="https://kaffeeundkommiss.github.io/wirtschaft/">Wirtschaft</a><a href="https://kaffeeundkommiss.github.io/sicherheitspolitik/"><span class="kk-lang">Sicherheitspolitik</span><span class="kk-kurz">Sicherheit</span></a><a href="https://kaffeeundkommiss.github.io/geschichte/" aria-current="true">Geschichte</a></nav>
 </div></div>
 {pfad(fn)}<div class="kk-kopf"><div class="kk-in">
   <a class="kk-schild" href="https://kaffeeundkommiss.github.io/geschichte/erster-weltkrieg/landkrieg/"><img src="icons/favicon.svg" alt="" width="44" height="44"><span><span class="kk-name" style="display:block">Landkrieg 1914–1918</span><span class="kk-unter" style="display:block">Panzer und Infanterie bei Bullecourt 1917</span></span></a>
